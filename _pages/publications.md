@@ -13,6 +13,16 @@ My research examines how novel technologies and digital environments reshape fir
 <ul class="pub-list">
   <li class="pub-item pub-item--textonly">
     <div class="pub-cite">
+      <p><span class="pub-title">More than Match-makers? How Do Influencer Management Systems Affect Content Volume and Variety</span> (with Ernst Osinga)</p>
+      <p><span class="pub-note">Accepted, <em>Journal of Marketing Research</em></span></p>
+      <details class="pub-abstract">
+        <summary>Abstract</summary>
+        <p>Influencer management systems (IMSs) have become essential tools for advertisers to reduce search frictions when identifying and selecting influencers, yet little is known about how these systems shape the content influencers produce. We construct a novel dataset of influencer content from top gaming channels on YouTube and examine a natural experiment created by the introduction of an IMS on a major digital game distribution platform. Our identification strategy exploits influencers’ varying levels of exposure to the IMS. We find that the IMS leads to a significant increase in content volume and a marginally significant increase in production effort. The increase in content volume is assortative: larger influencers expand their coverage of larger games, whereas smaller influencers expand their coverage of smaller games. However, these efficiency gains are accompanied by a reduction in content diversity, both within and across influencers. We further document that aggregate audience engagement, measured by the total number of comments, increases, and that influencers shift their non-IMS-managed content toward niche genres. We discuss the implications for platforms, influencers, and advertisers.</p>
+      </details>
+    </div>
+  </li>
+   <li class="pub-item pub-item--textonly">
+    <div class="pub-cite">
       <p>Iyengar, Raghu, Young-Hoon Park, and <strong>Qi Yu</strong> (2022). <a href="https://doi.org/10.1177/00222437221080163">The Impact of Subscription Programs on Customer Purchases</a>. <em>Journal of Marketing Research</em>, 59(6), 1101&ndash;1119.</p>
       <p><span class="pub-note">JMR Top Cited Article, 2022&ndash;2023</span></p>
       <details class="pub-abstract">
@@ -26,17 +36,7 @@ My research examines how novel technologies and digital environments reshape fir
 ## Working Papers
 
 <ul class="pub-list">
-  <li class="pub-item pub-item--textonly">
-    <div class="pub-cite">
-      <p><span class="pub-title">More than Match-makers? How Do Influencer Management Systems Affect Content Volume and Variety</span> (with Ernst Osinga)</p>
-      <p><span class="pub-note">Accepted, <em>Journal of Marketing Research</em></span></p>
-      <details class="pub-abstract">
-        <summary>Abstract</summary>
-        <p>Influencer management systems (IMSs) have become essential tools for advertisers to reduce search frictions when identifying and selecting influencers, yet little is known about how these systems shape the content influencers produce. We construct a novel dataset of influencer content from top gaming channels on YouTube and examine a natural experiment created by the introduction of an IMS on a major digital game distribution platform. Our identification strategy exploits influencers’ varying levels of exposure to the IMS. We find that the IMS leads to a significant increase in content volume and a marginally significant increase in production effort. The increase in content volume is assortative: larger influencers expand their coverage of larger games, whereas smaller influencers expand their coverage of smaller games. However, these efficiency gains are accompanied by a reduction in content diversity, both within and across influencers. We further document that aggregate audience engagement, measured by the total number of comments, increases, and that influencers shift their non-IMS-managed content toward niche genres. We discuss the implications for platforms, influencers, and advertisers.</p>
-      </details>
-    </div>
-  </li>
-  <li class="pub-item pub-item--textonly">
+ <li class="pub-item pub-item--textonly">
     <div class="pub-cite">
       <p><span class="pub-title"><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5158597">Organic Content, Embargoes, and Quality Obfuscation: Evidence from the Gaming Industry</a></span> (with Zhe Lin)</p>
       <details class="pub-abstract">
